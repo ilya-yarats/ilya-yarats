@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="728" height="130" viewBox="0 0 728 130" role="img" aria-labelledby="title desc">
+  <title id="title">Hybrid retrieval with Qwen2.5 1.5B</title>
+  <desc id="desc">60 answerable questions per row. 59 had every source in the first five results, 26 had an exact answer, and 16 had both the exact answer and the exact citation set.</desc>
+  <style>
+    .paper {fill:#f6f8fa} .label {fill:#1f2937} .track {stroke:#d4dce5}
+    .hit {stroke:#2061af} .both {stroke:#097467}
+    @media (prefers-color-scheme:dark) {
+      .paper {fill:#161b22} .label {fill:#f0f6fc} .track {stroke:#373f4b}
+      .hit {stroke:#79b8ff} .both {stroke:#4cd6ba}
+    }
+  </style>
+  <rect width="728" height="130" rx="9" class="paper"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" class="label">
+    <text x="18" y="34.5">All sources in top 5</text>
+    <path class="track" stroke-width="4.6" d="M640.5 20v18"/>
+    <path class="hit" stroke-width="4.6" d="M232.0 20v18M238.5 20v18M245.0 20v18M251.5 20v18M258.0 20v18M264.5 20v18M271.0 20v18M277.5 20v18M284.0 20v18M290.5 20v18M302.0 20v18M308.5 20v18M315.0 20v18M321.5 20v18M328.0 20v18M334.5 20v18M341.0 20v18M347.5 20v18M354.0 20v18M360.5 20v18M372.0 20v18M378.5 20v18M385.0 20v18M391.5 20v18M398.0 20v18M404.5 20v18M411.0 20v18M417.5 20v18M424.0 20v18M430.5 20v18M442.0 20v18M448.5 20v18M455.0 20v18M461.5 20v18M468.0 20v18M474.5 20v18M481.0 20v18M487.5 20v18M494.0 20v18M500.5 20v18M512.0 20v18M518.5 20v18M525.0 20v18M531.5 20v18M538.0 20v18M544.5 20v18M551.0 20v18M557.5 20v18M564.0 20v18M570.5 20v18M582.0 20v18M588.5 20v18M595.0 20v18M601.5 20v18M608.0 20v18M614.5 20v18M621.0 20v18M627.5 20v18M634.0 20v18"/>
+    <text x="709" y="34.5" font-weight="650" text-anchor="end">59 / 60</text>
+    <text x="18" y="70.5">Exact answer</text>
+    <path class="track" stroke-width="4.6" d="M411.0 56v18M417.5 56v18M424.0 56v18M430.5 56v18M442.0 56v18M448.5 56v18M455.0 56v18M461.5 56v18M468.0 56v18M474.5 56v18M481.0 56v18M487.5 56v18M494.0 56v18M500.5 56v18M512.0 56v18M518.5 56v18M525.0 56v18M531.5 56v18M538.0 56v18M544.5 56v18M551.0 56v18M557.5 56v18M564.0 56v18M570.5 56v18M582.0 56v18M588.5 56v18M595.0 56v18M601.5 56v18M608.0 56v18M614.5 56v18M621.0 56v18M627.5 56v18M634.0 56v18M640.5 56v18"/>
+    <path class="hit" stroke-width="4.6" d="M232.0 56v18M238.5 56v18M245.0 56v18M251.5 56v18M258.0 56v18M264.5 56v18M271.0 56v18M277.5 56v18M284.0 56v18M290.5 56v18M302.0 56v18M308.5 56v18M315.0 56v18M321.5 56v18M328.0 56v18M334.5 56v18M341.0 56v18M347.5 56v18M354.0 56v18M360.5 56v18M372.0 56v18M378.5 56v18M385.0 56v18M391.5 56v18M398.0 56v18M404.5 56v18"/>
+    <text x="709" y="70.5" font-weight="650" text-anchor="end">26 / 60</text>
+    <text x="18" y="106.5">Answer + citations match</text>
+    <path class="track" stroke-width="4.6" d="M341.0 92v18M347.5 92v18M354.0 92v18M360.5 92v18M372.0 92v18M378.5 92v18M385.0 92v18M391.5 92v18M398.0 92v18M404.5 92v18M411.0 92v18M417.5 92v18M424.0 92v18M430.5 92v18M442.0 92v18M448.5 92v18M455.0 92v18M461.5 92v18M468.0 92v18M474.5 92v18M481.0 92v18M487.5 92v18M494.0 92v18M500.5 92v18M512.0 92v18M518.5 92v18M525.0 92v18M531.5 92v18M538.0 92v18M544.5 92v18M551.0 92v18M557.5 92v18M564.0 92v18M570.5 92v18M582.0 92v18M588.5 92v18M595.0 92v18M601.5 92v18M608.0 92v18M614.5 92v18M621.0 92v18M627.5 92v18M634.0 92v18M640.5 92v18"/>
+    <path class="both" stroke-width="4.6" d="M232.0 92v18M238.5 92v18M245.0 92v18M251.5 92v18M258.0 92v18M264.5 92v18M271.0 92v18M277.5 92v18M284.0 92v18M290.5 92v18M302.0 92v18M308.5 92v18M315.0 92v18M321.5 92v18M328.0 92v18M334.5 92v18"/>
+    <text x="709" y="106.5" font-weight="650" text-anchor="end">16 / 60</text>
+  </g>
+</svg>
